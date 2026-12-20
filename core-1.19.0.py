@@ -161,7 +161,7 @@ LANGS = {
     "java": {"file": "Main.java", "run": ["java", "--enable-native-access=ALL-UNNAMED", "-Xss8m", "-XX:+UseSerialGC", "-XX:TieredStopAtLevel=1", "-Xshare:auto", "Main.java"], "need": "java", "pkgs": ["jdk-openjdk"], "ver": ["java", "--version"]},
     "kotlin": {"file": "main.kt", "build": ["kotlinc", "-nowarn", "main.kt", "-include-runtime", "-d", "main.jar"], "run": ["java", "-Xss8m", "-XX:+UseSerialGC", "-jar", "main.jar"],
                "need": "kotlinc", "pkgs": ["kotlin", "jdk-openjdk"], "ver": ["kotlinc", "-version"], "slow": True},
-    "c": {"file": "main.c", "build": ["gcc", "-std=c17", "-O1", "-Wall", "-fdiagnostics-color=never", "-o", "main", "main.c", "-lm"], "run": ["./main"], "need": "gcc", "pkgs": ["gcc"], "ver": ["gcc", "--version"]},
+    "c": {"file": "main.c", "build": ["gcc", "-std=c23", "-O1", "-Wall", "-fdiagnostics-color=never", "-o", "main", "main.c", "-lm"], "run": ["./main"], "need": "gcc", "pkgs": ["gcc"], "ver": ["gcc", "--version"]},
     "arduino": {"file": "sketch.ino", "build": ["g++", "-std=gnu++17", "-O1", "-Wall", "-fdiagnostics-color=never", "-I.", "-include", "Arduino.h", "-x", "c++", "-o", "main", "sketch.ino"], "run": ["./main"], "need": "g++", "pkgs": ["gcc"], "ver": ["g++", "--version"]},
     # The Electronics course: the same simulator, built as an Arduino Mega 2560 (pins, PWM and interrupts of a Mega).
     "electronics": {"file": "sketch.ino", "build": ["g++", "-std=gnu++17", "-O1", "-Wall", "-fdiagnostics-color=never", "-DSA_MEGA", "-fsingle-precision-constant", "-I.", "-include", "Arduino.h", "-x", "c++", "-o", "main", "sketch.ino"], "run": ["./main"], "need": "g++", "pkgs": ["gcc"], "ver": ["g++", "--version"]},

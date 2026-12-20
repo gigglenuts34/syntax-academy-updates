@@ -1,18 +1,19 @@
 {
   "app": "syntax-academy",
-  "version": "1.18.0",
-  "file": "SyntaxAcademy-1.18.0.html",
-  "sha256": "14c1566b4ab1d82f7aa79cd9f34adf7536d4680dd227173048b0b15bf76ab89d",
-  "size": 11028496,
-  "core": "core-1.18.0.py",
+  "version": "1.19.0",
+  "file": "SyntaxAcademy-1.19.0.html",
+  "sha256": "b26cc95376606fd95018020e7e06441af72a69dede4b9f4db442e38db4940239",
+  "size": 11089003,
+  "core": "core-1.19.0.py",
   "core_sha256": "590a1ae811e499bc7e6d879624da84d2c2a69512ca8ee0aab723d2ef8537bdcd",
   "core_size": 423926,
-  "date": "2026-11-13",
+  "date": "2026-12-19",
   "notes": [
-    "The C course now goes from beginner to professional: 82 lessons, targeting C23 with GCC 16.",
-    "New deep dives: C23 features, dates and times, and bounded strings done right.",
-    "New advanced lessons: a mini shell with pipes, signals, sockets, sanitizers and Valgrind hands on, secure coding, and the ABI and calling C from other languages.",
-    "New \"Working like a pro\" unit: make, modules and opaque types, static analysis, CI matrices, getopt_long tools, and shipping shared libraries.",
-    "Every C exercise now has wrong answers its tests reject, every lesson a Common mistakes note, and the capstones milestones."
+    "A brand-new look: clean, calm and easy to read, in light and dark, matching Distro Academy.",
+    "The sidebar is now grouped into Learn, Practice and You, with your level and progress at the bottom.",
+    "Every language has a flat tile in its own colour, and the colour skins work with the new look too.",
+    "Miss the glossy glass and live sky? Switch back any time in Settings, Look & feel, Style: Classic.",
+    "The new look doesn't draw the live sky, so the app is lighter on your graphics card.",
+    "Fixed: example output in lessons was hard to read in light mode."
   ]
 }
